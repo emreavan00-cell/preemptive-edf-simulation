@@ -28,5 +28,5 @@ Projeyi yerel bilgisayarınızda çalıştırmak için **JDK 21** (veya uyumlu b
 
 1. Depoyu klonlayın veya dosyaları indirin:
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/preemptive-edf-simulation.git](https://github.com/KULLANICI_ADIN/preemptive-edf-simulation.git)
+   git clone [https://github.com/KULLANICI_ADIN/preemptive-edf-simulation.git](https://github.com/emreavan00/preemptive-edf-simulation.git)
    cd preemptive-edf-simulation
